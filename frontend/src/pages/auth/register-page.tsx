@@ -1,7 +1,8 @@
+import '@/components/SkeletonLoader3D';
 import React, { useState } from 'react';
 import { useNavigate, useParams, Link } from "react-router-dom";
 import { Lock, Eye, EyeOff, User, Mail, MapPin, Key, AlertCircle, ArrowLeft, Sparkles } from "lucide-react";
-import { AuthLayout, AuthRole } from "../../components/auth/AuthLayout";
+import { AuthLayout, AuthRole } from '@/layouts/AuthLayout';
 import apiClient from '@/lib/api-client';
 
 
@@ -129,7 +130,7 @@ export const RegisterPage: React.FC = () => {
         {/* BACK BUTTON */}
         
 
-        <div className="bg-white/95 backdrop-blur-2xl rounded-2xl sm:rounded-3xl shadow-2xl p-4 sm:p-8 w-full max-w-lg border border-white/50">
+        <div className="relative z-40 bg-white/95 backdrop-blur-2xl rounded-2xl sm:rounded-3xl shadow-2xl p-4 sm:p-8 w-full max-w-lg border border-white/50">
           <div className="text-center mb-4 sm:mb-6">
             <h2 className="text-xl sm:text-2xl font-black text-slate-900">Create Account</h2>
             <p className="text-xs text-slate-500 mt-1">Register as {authRole} with your security PIN</p>
@@ -145,14 +146,14 @@ export const RegisterPage: React.FC = () => {
             <div>
               <label className="block text-[10px] sm:text-xs font-bold text-slate-700 uppercase mb-1">Full Name</label>
               <div className="relative">
-                <User className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3" />
+                <User className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3 pointer-events-none" />
                 <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Juan Santos" className="w-full bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-[11px] sm:text-sm rounded-xl pl-9 sm:pl-11 pr-3 py-1.5 sm:py-2.5 outline-none focus:border-blue-500 transition-all font-medium" required />
               </div>
             </div>
             <div>
               <label className="block text-[10px] sm:text-xs font-bold text-slate-700 uppercase mb-1">Email</label>
               <div className="relative">
-                <Mail className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3" />
+                <Mail className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3 pointer-events-none" />
                 <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="name@jrmsu.edu.ph" className="w-full bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-[11px] sm:text-sm rounded-xl pl-9 sm:pl-11 pr-3 py-1.5 sm:py-2.5 outline-none focus:border-blue-500 transition-all font-medium" required />
               </div>
             </div>
@@ -160,7 +161,7 @@ export const RegisterPage: React.FC = () => {
               <div>
                 <label className="block text-[10px] sm:text-xs font-bold text-slate-700 uppercase mb-1">Password</label>
                 <div className="relative">
-                  <Lock className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3" />
+                  <Lock className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3 pointer-events-none" />
                   <input 
                     type={showPassword ? "text" : "password"} 
                     value={password} 
@@ -175,7 +176,7 @@ export const RegisterPage: React.FC = () => {
               <div>
                 <label className="block text-[10px] sm:text-xs font-bold text-slate-700 uppercase mb-1">Confirm Password</label>
                 <div className="relative">
-                  <Lock className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3" />
+                  <Lock className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3 pointer-events-none" />
                   <input 
                     type={showConfirmPassword ? "text" : "password"} 
                     value={confirmPassword} 
@@ -191,7 +192,7 @@ export const RegisterPage: React.FC = () => {
             <div>
               <label className="block text-[10px] sm:text-xs font-bold text-slate-700 uppercase mb-1">6-Digit Security PIN</label>
               <div className="relative">
-                <Key className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3" />
+                <Key className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 absolute left-3 sm:left-3.5 top-2 sm:top-3 pointer-events-none" />
                 <input 
                   type="password" 
                   maxLength={6} 

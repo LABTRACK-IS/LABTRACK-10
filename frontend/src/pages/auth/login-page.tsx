@@ -1,7 +1,8 @@
+import '@/components/SkeletonLoader3D';
 import React, { useState, useRef, useEffect } from 'react';
 import { useNavigate, useParams, Link } from "react-router-dom";
 import { Lock, Eye, EyeOff, User, Key, ShieldCheck, AlertCircle, ArrowLeft, CheckCircle2, Loader2 } from "lucide-react";
-import { AuthLayout, AuthRole } from "../../components/auth/AuthLayout";
+import { AuthLayout, AuthRole } from '@/layouts/AuthLayout';
 import apiClient from "@/lib/api-client";
 
 export const LoginPage: React.FC = () => {
@@ -250,7 +251,7 @@ export const LoginPage: React.FC = () => {
         
 
         {step === 1 ? (
-          <div className="bg-white/95 backdrop-blur-2xl rounded-2xl sm:rounded-3xl shadow-2xl p-5 sm:p-8 w-full max-w-md border border-white/50">
+          <div className="relative z-40 bg-white/95 backdrop-blur-2xl rounded-2xl sm:rounded-3xl shadow-2xl p-5 sm:p-8 w-full max-w-md border border-white/50">
             <div className="text-center mb-6">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900">Welcome!</h2>
               <p className="text-xs text-slate-500 mt-1">Sign in to your {authRole} account</p>
@@ -266,14 +267,14 @@ export const LoginPage: React.FC = () => {
               <div>
                 <label className="block text-[10px] font-bold text-slate-700 uppercase mb-1">Email</label>
                 <div className="relative group">
-                  <User className="w-4 h-4 text-slate-400 absolute left-3 top-2.5 group-focus-within:text-blue-500 transition-colors" />
+                  <User className="w-4 h-4 text-slate-400 absolute left-3 top-2.5 group-focus-within:text-blue-500 transition-colors pointer-events-none" />
                   <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="name@jrmsu.edu.ph" className="w-full bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 pl-9 py-2 rounded-xl text-xs outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15 transition-all duration-300" required />
                 </div>
               </div>
               <div>
                 <label className="block text-[10px] font-bold text-slate-700 uppercase mb-1">Password</label>
                 <div className="relative group">
-                  <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5 group-focus-within:text-blue-500 transition-colors" />
+                  <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5 group-focus-within:text-blue-500 transition-colors pointer-events-none" />
                   <input type={showPassword ? "text" : "password"} autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Password" className="w-full bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 pl-9 pr-9 py-2 rounded-xl text-xs outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15 transition-all duration-300" required />
                   <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 transition-colors">
                     {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
