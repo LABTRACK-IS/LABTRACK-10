@@ -1,168 +1,179 @@
-﻿# LabTrack v10 - Status Report
+﻿# Capstone Dossier - Iteration 10
 
-Generated: 2026-11-30 05:03:09
+**Dossier ID:** `CPD-20261130-010`
+**Filed:** 2026-11-30
+**Custodian:** Automated Registry
+**Milestone:** Tenth and final reference build
 
-Iteration 10 of the LabTrack codebase. Full backend + frontend inventory with issues tracked per layer.
+---
 
-## Backend status
+## Dossier header
 
-| Component | Count |
-|-----------|-------|
+This dossier records the complete state of the LabTrack codebase at milestone 10. It serves as the definitive register for custody, future reference, and any handover to successor teams.
+
+Ten iterations have accumulated here. This dossier marks the point where the series becomes a **stable capstone** - a fixed reference from which future work derives.
+
+## Backend register
+
+| Asset | Registered count |
+|-------|------------------|
 | Controllers | 29 |
-| Services | 17 |
-| Entities | 32 |
-| EF Migrations | 10 |
+| Application services | 17 |
+| Domain entities | 32 |
+| EF Core migrations | 10 |
 | Test classes | 23 |
-| C# files | 350 |
-| TODO/FIXME | 0 |
+| C# source files | 350 |
+| Open debits (TODO) | 0 |
 
-### Controllers (29)
+### Controller entries (29)
 
-- AiAssistant
-- Analytics
-- Asset
-- Audit
-- Auth
-- ChainOfCustody
-- Communication
-- Financial
-- IdempotencyRecords
-- InstructorCommunication
-- Laboratories
-- Maintenance
-- MaintenanceRecord
-- MaintenanceRecords
-- Network
-- NetworkIncident
-- NetworkInfo
-- Notification
-- PcUsage
-- ProblemReport
-- Qr
-- QrAdmin
-- QrSession
-- RepairTicket
-- Replacement
-- ReplacementRecord
-- Reservation
-- Users
-- Workstations
+- `AiAssistant`
+- `Analytics`
+- `Asset`
+- `Audit`
+- `Auth`
+- `ChainOfCustody`
+- `Communication`
+- `Financial`
+- `IdempotencyRecords`
+- `InstructorCommunication`
+- `Laboratories`
+- `Maintenance`
+- `MaintenanceRecord`
+- `MaintenanceRecords`
+- `Network`
+- `NetworkIncident`
+- `NetworkInfo`
+- `Notification`
+- `PcUsage`
+- `ProblemReport`
+- `Qr`
+- `QrAdmin`
+- `QrSession`
+- `RepairTicket`
+- `Replacement`
+- `ReplacementRecord`
+- `Reservation`
+- `Users`
+- `Workstations`
 
-### Services (17)
+### Service entries (17)
 
-- AiAssistant
-- Analytics
-- Asset
-- Audit
-- Auth
-- Communication
-- Financial
-- Maintenance
-- Network
-- Notification
-- PcUsage
-- ProblemReport
-- Qr
-- RepairTicket
-- Replacement
-- Reservation
-- User
+- `AiAssistant`
+- `Analytics`
+- `Asset`
+- `Audit`
+- `Auth`
+- `Communication`
+- `Financial`
+- `Maintenance`
+- `Network`
+- `Notification`
+- `PcUsage`
+- `ProblemReport`
+- `Qr`
+- `RepairTicket`
+- `Replacement`
+- `Reservation`
+- `User`
 
-### Entities (32)
+### Entity entries (32)
 
-- AiChatMessage
-- AiChatSession
-- Asset
-- AuditLog
-- AuthSession
-- ChainOfCustodyEvent
-- Communication
-- ComponentReplacement
-- DamageAttribution
-- FinancialExpense
-- FinancialRecord
-- IdempotencyKey
-- InstructorCommunication
-- Laboratory
-- MaintenanceRecord
-- MaintenanceSchedule
-- NetworkDevice
-- NetworkIncident
-- Notification
-- PcTelemetryEvent
-- PcUsageLog
-- ProblemReport
-- QrCode
-- QrSession
-- RefreshToken
-- RepairTicket
-- ReplacementRecord
-- ReplacementRequest
-- Reservation
-- User
-- Workstation
-- WorkstationSession
+- `AiChatMessage`
+- `AiChatSession`
+- `Asset`
+- `AuditLog`
+- `AuthSession`
+- `ChainOfCustodyEvent`
+- `Communication`
+- `ComponentReplacement`
+- `DamageAttribution`
+- `FinancialExpense`
+- `FinancialRecord`
+- `IdempotencyKey`
+- `InstructorCommunication`
+- `Laboratory`
+- `MaintenanceRecord`
+- `MaintenanceSchedule`
+- `NetworkDevice`
+- `NetworkIncident`
+- `Notification`
+- `PcTelemetryEvent`
+- `PcUsageLog`
+- `ProblemReport`
+- `QrCode`
+- `QrSession`
+- `RefreshToken`
+- `RepairTicket`
+- `ReplacementRecord`
+- `ReplacementRequest`
+- `Reservation`
+- `User`
+- `Workstation`
+- `WorkstationSession`
 
-### Migrations (10)
+### Migration lineage (10)
 
-- 20261024094702_FixShadowColumns
-- 20261024094702_FixShadowColumns.Designer
-- 20261024162809_AddNetworkDevices
-- 20261024162809_AddNetworkDevices.Designer
-- 20261024165714_AddPcUsageLogBaseEntityColumns
-- 20261024165714_AddPcUsageLogBaseEntityColumns.Designer
-- 20261024172815_DropShadowFkColumns-20261025012745
-- 20261024172815_DropShadowFkColumns-20261025012745.Designer
-- 20261025055855_AddReplacementRecordAndInstructorCommTables
-- 20261025055855_AddReplacementRecordAndInstructorCommTables.Designer
+- `20261024094702_FixShadowColumns`
+- `20261024094702_FixShadowColumns.Designer`
+- `20261024162809_AddNetworkDevices`
+- `20261024162809_AddNetworkDevices.Designer`
+- `20261024165714_AddPcUsageLogBaseEntityColumns`
+- `20261024165714_AddPcUsageLogBaseEntityColumns.Designer`
+- `20261024172815_DropShadowFkColumns-20261025012745`
+- `20261024172815_DropShadowFkColumns-20261025012745.Designer`
+- `20261025055855_AddReplacementRecordAndInstructorCommTables`
+- `20261025055855_AddReplacementRecordAndInstructorCommTables.Designer`
 
-## Frontend status
+## Frontend register
 
-| Component | Count |
-|-----------|-------|
+| Asset | Registered count |
+|-------|------------------|
 | Admin views | 0 |
 | Instructor views | 0 |
-| Pages | 30 |
+| Route pages | 30 |
 | Custom hooks | 3 |
 | TS/TSX files | 50 |
 | Test files | 0 |
-| TODO/FIXME | 0 |
+| Open debits (TODO) | 0 |
 
-### Admin views (0)
-
-
-### Instructor views (0)
+### Admin view entries (0)
 
 
-### Hooks (3)
+### Instructor view entries (0)
 
-- useNotificationPolling
-- usePcSession
-- useRealtime
 
-## Known issues
+### Hook entries (3)
 
-See the Issues tab. Labels: `backend`, `frontend`, `security`, `testing`, `quality`, `docs`.
+- `useNotificationPolling`
+- `usePcSession`
+- `useRealtime`
 
-## How to run
+## Open investigations
 
-### Backend
+All open work items are tracked in the issue registry with labels: `backend`, `frontend`, `security`, `testing`, `quality`, `docs`.
+
+## Custodian directives
+
+### To activate backend custody
 
     cd backend/LabTrack.CSharp/src/LabTrack.Api
     dotnet restore
     dotnet run
 
-### Frontend
+### To activate frontend custody
 
     cd frontend
     npm install
     npm run dev
 
-### Endpoints
+### Registry endpoints
 
-- Frontend: http://localhost:3000
-- Swagger:  http://localhost:5000/swagger
-- Health:   http://localhost:5000/health/live
+- Frontend : http://localhost:3000
+- Swagger  : http://localhost:5000/swagger
+- Health   : http://localhost:5000/health/live
 
 ---
-Generated 2026-11-30 05:03:09
+
+Filed by automated registry on 2026-11-30 05:05:56
+Seal: `CPD-20261130-010`

@@ -1,32 +1,47 @@
-﻿# v10 Baseline Metrics
+﻿# Build Ledger - Capstone 10
 
-Generated: 2026-11-30 05:03:09
-
-## Backend baseline
-- Controllers: 29
-- Services: 17
-- Entities: 32
-- Migrations: 10
-- Test classes: 23
-- C# files: 350
-- TODO/FIXME: 0
-
-## Frontend baseline
-- Admin views: 0
-- Instructor views: 0
-- Pages: 30
-- Custom hooks: 3
-- TS/TSX files: 50
-- Test files: 0
-- TODO/FIXME: 0
-
-## Backend TODO files
-
-- None
-
-## Frontend TODO files
-
-- None
+**Ledger ID:** `CPD-20261130-010-L`
+**Filed:** 2026-11-30 05:05:56
 
 ---
-Generated 2026-11-30 05:03:09
+
+## Lineage
+
+The LabTrack line reached milestone 10 with this build. Each entry below records the settled baseline at the time of filing.
+
+## Backend ledger
+
+| Entry | Settled value |
+|-------|---------------|
+| Controllers in custody | 29 |
+| Services in custody | 17 |
+| Entities in custody | 32 |
+| Migrations in lineage | 10 |
+| Test assets | 23 |
+| C# files in register | 350 |
+| Open debits | 0 |
+
+## Frontend ledger
+
+| Entry | Settled value |
+|-------|---------------|
+| Admin views in custody | 0 |
+| Instructor views in custody | 0 |
+| Pages in custody | 30 |
+| Hooks in custody | 3 |
+| TS/TSX files in register | 50 |
+| Test assets | 0 |
+| Open debits | 0 |
+
+## Open debits - backend
+
+No open debits recorded.
+
+## Open debits - frontend
+
+No open debits recorded.
+
+---
+
+Ledger closed on 2026-11-30 05:05:56
+Reference: `CPD-20261130-010-L`
